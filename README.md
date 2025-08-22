@@ -1,6 +1,6 @@
-# 🎵 Spotify Clone (HTML, CSS, JavaScript)
+# 🎵 Spotify Clone (HTML, CSS)
 
-A visually inspired clone of the Spotify web interface built using pure HTML, CSS, and JavaScript. This project recreates the look and feel of Spotify’s homepage and player UI to sharpen front-end development skills.
+A visually inspired clone of the Spotify web interface built using pure HTML, CSS. This project recreates the look and feel of Spotify’s homepage and player UI to sharpen front-end development skills.
 
 ## ✨ Features
 - Sidebar navigation and main content layout
@@ -11,7 +11,7 @@ A visually inspired clone of the Spotify web interface built using pure HTML, CS
 ## 🛠️ Technologies Used
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+
 
 ## 📦 Getting Started
 1. Clone the repository  
@@ -22,8 +22,7 @@ A visually inspired clone of the Spotify web interface built using pure HTML, CS
 No installation or build steps required — just open and explore!
 
 ## 🎯 Purpose
-This project is a front-end exercise to understand layout structuring, styling, and basic interactivity. It’s ideal for beginners looking to replicate real-world UIs and practice DOM manipulation.
-
+This project is a front-end exercise to understand layout structuring, styling, and basic interactivity. It’s ideal for beginners looking to replicate real-world UIs 
 
 
 ---
